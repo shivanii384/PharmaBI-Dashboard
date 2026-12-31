@@ -1,0 +1,85 @@
+Date,Medicine_Name,Category,Quantity_Sold,Quantity_Purchased,Purchase_Price,Selling_Price,Available_Stock,Supplier
+10-01-2026,Antiseptic Cream,Ointment,61,99,40,58,51,MedSupply Co
+14-01-2026,Eye Drops,Drops,14,26,55,78,162,HealthLine Distributors
+14-01-2026,Antiseptic Cream,Ointment,72,38,40,58,169,ABC Pharma
+20-01-2026,Omeprazole,Capsule,16,55,3,5,112,ABC Pharma
+26-01-2026,ORS Sachet,Powder,33,5,15,21,147,ABC Pharma
+31-01-2026,Eye Drops,Drops,31,63,55,78,179,MedSupply Co
+01-02-2026,ORS Sachet,Powder,29,8,15,21,58,HealthLine Distributors
+02-02-2026,Antiseptic Cream,Ointment,19,100,40,58,63,ABC Pharma
+16-02-2026,Omeprazole,Capsule,75,54,3,5,20,MedSupply Co
+18-02-2026,Antiseptic Cream,Ointment,51,74,40,58,19,MedSupply Co
+26-02-2026,Amoxicillin 250,Capsule,,76,4,6,18,ABC Pharma
+01-03-2026,Eye Drops,Drops,68,7,55,78,60,HealthLine Distributors
+04-03-2026,Vitamin C,Tablet,19,62,2,3.5,124,HealthLine Distributors
+04-03-2026,Cough Syrup,Syrup,24,91,60,85,169,MedSupply Co
+15-03-2026,Antacid Syrup,Syrup,37,17,70,95,124,ABC Pharma
+16-03-2026,Vitamin C,Tablet,65,84,2,3.5,94,ABC Pharma
+18-03-2026,Paracetamol 500,Tablet,27,18,1,2,126,MedSupply Co
+19-03-2026,Antacid Syrup,Syrup,55,83,70,95,17,ABC Pharma
+29-03-2026,Amoxicillin 250,Capsule,21,3,4,6,43,MedSupply Co
+10-04-2026,Eye Drops,Drops,35,51,55,78,194,ABC Pharma
+15-04-2026,Antacid Syrup,Syrup,66,79,70,95,161,ABC Pharma
+16-04-2026,Paracetamol 500,Tablet,72,46,1,2,42,MedSupply Co
+23-04-2026,Cetirizine,Tablet,18,29,1.5,abc,125,ABC Pharma
+25-04-2026,Cetirizine,Tablet,79,7,1.5,3,152,MedSupply Co
+29-04-2026,ORS Sachet,Powder,24,10,15,21,50,ABC Pharma
+30-04-2026,Omeprazole,Capsule,6,62,3,5,155,ABC Pharma
+04-05-2026,Cetirizine,Tablet,59,9,1.5,3,59,MedSupply Co
+07-05-2026,Amoxicillin 250,Capsule,55,50,4,6,132,ABC Pharma
+08-05-2026,Cough Syrup,Syrup,28,89,60,85,67,ABC Pharma
+08-05-2026,Paracetamol 500,Tablet,29,35,1,2,15,ABC Pharma
+09-05-2026,Paracetamol 500,Tablet,32,37,1,2,133,ABC Pharma
+16-05-2026,Antacid Syrup,Syrup,66,88,70,95,46,MedSupply Co
+16-05-2026,Cetirizine,Tablet,39,5,1.5,3,51,HealthLine Distributors
+19-05-2026,Cetirizine,Tablet,65,89,1.5,3,175,ABC Pharma
+24-05-2026,Paracetamol 500,Tablet,65,33,1,2,54,MedSupply Co
+31-02-2026,Cough Syrup,Syrup,5,18,60,85,112,MedSupply Co
+28-05-2026,Vitamin C,Tablet,14,15,2,3.5,136,HealthLine Distributors
+03-06-2026,Eye Drops,Drops,72,63,55,78,92,MedSupply Co
+08-06-2026,Paracetamol 500,Tablet,78,87,1,2,119,HealthLine Distributors
+09-06-2026,Vitamin C,Tablet,15,18,2,3.5,31,MedSupply Co
+10-06-2026,ORS Sachet,Powder,64,74,15,21,121,HealthLine Distributors
+16-06-2026,Eye Drops,Drops,38,69,55,78,112,ABC Pharma
+16-06-2026,Vitamin C,Tablet,69,77,2,3.5,136,ABC Pharma
+23-06-2026,Paracetamol 500,Tablet,75,58,1,2,117,MedSupply Co
+25-06-2026,Amoxicillin 250,Capsule,24,62,4,6,112,ABC Pharma
+26-06-2026,Eye Drops,Drops,62,92,55,78,94,HealthLine Distributors
+26-06-2026,Vitamin C,Tablet,15,84,2,3.5,35,HealthLine Distributors
+27-06-2026,ORS Sachet,Powder,7,-20,15,21,95,ABC Pharma
+01-07-2026,Paracetamol 500,Tablet,63,84,1,2,154,MedSupply Co
+02-07-2026,Omeprazole,Capsule,45,11,3,5,189,HealthLine Distributors
+10-07-2026,Omeprazole,Capsule,17,70,3,5,187,ABC Pharma
+16-07-2026,Paracetamol 500,Tablet,47,66,1,2,164,HealthLine Distributors
+22-07-2026,Cetirizine,Tablet,64,51,1.5,3,195,ABC Pharma
+23-07-2026,ORS Sachet,Powder,56,50,15,21,31,HealthLine Distributors
+23-07-2026,Cetirizine,Tablet,67,20,1.5,3,175,ABC Pharma
+02-08-2026,Amoxicillin 250,Capsule,20,50,4,6,118,HealthLine Distributors
+03-08-2026,Cough Syrup,Syrup,23,69,60,85,35,MedSupply Co
+05-08-2026,Amoxicillin 250,Capsule,38,51,4,6,43,MedSupply Co
+09-08-2026,,Capsule,70,51,4,6,91,HealthLine Distributors
+18-08-2026,Amoxicillin 250,Capsule,56,70,4,6,76,ABC Pharma
+20-08-2026,Antiseptic Cream,Ointment,76,3,40,58,199,ABC Pharma
+20-08-2026,Cough Syrup,Syrup,70,68,60,85,127,MedSupply Co
+02-09-2026,Omeprazole,Capsule,27,55,3,5,167,HealthLine Distributors
+14-09-2026,ORS Sachet,Powder,21,68,15,21,43,MedSupply Co
+23-09-2026,Cough Syrup,Syrup,51,21,60,85,96,ABC Pharma
+23-09-2026,Omeprazole,Capsule,68,45,3,5,192,ABC Pharma
+25-09-2026,Omeprazole,Capsule,38,71,3,5,56,HealthLine Distributors
+27-09-2026,Cetirizine,Tablet,22,55,1.5,3,54,ABC Pharma
+05-10-2026,Antiseptic Cream,Ointment,69,42,40,58,167,ABC Pharma
+08-10-2026,Antiseptic Cream,Ointment,21,2,40,58,8,MedSupply Co
+09-10-2026,ORS Sachet,Powder,40,90,15,21,111,HealthLine Distributors
+12-10-2026,Cetirizine,Tablet,12,41,1.5,3,179,MedSupply Co
+12-10-2026,Antiseptic Cream,Ointment,66,100,40,58,32,MedSupply Co
+13-10-2026,Cetirizine,Tablet,78,40,1.5,3,92,MedSupply Co
+14-10-2026,Cough Syrup,Syrup,28,13,60,85,153,MedSupply Co
+18-10-2026,Paracetamol 500,Tablet,24,68,1,2,30,HealthLine Distributors
+01-11-2026,Antacid Syrup,Syrup,68,74,70,95,121,ABC Pharma
+09-11-2026,Antacid Syrup,Syrup,77,40,70,95,37,MedSupply Co
+13-11-2026,Antiseptic Cream,Ointment,11,58,40,58,179,MedSupply Co
+21-11-2026,Amoxicillin 250,Capsule,37,44,4,6,159,HealthLine Distributors
+20-01-2026,Omeprazole,Capsule,16,55,3,5,112,ABC Pharma
+16-03-2026,Vitamin C,Tablet,65,84,2,3.5,94,ABC Pharma
+09-05-2026,Paracetamol 500,Tablet,32,37,1,2,133,ABC Pharma
+02-09-2026,Omeprazole,Capsule,27,55,3,5,167,HealthLine Distributors
